@@ -1,10 +1,10 @@
 {
-  "verified_at": "2026-11-18T20:54:09.720232+00:00",
+  "verified_at": "2026-12-18T10:59:26.671417+00:00",
   "artifact": "EscapeAcademy2-Russian-Setup.exe",
-  "bytes": 13331652,
-  "sha256": "e2571666f6ffcb0ca02b173b0d9cc96924f32afe9117152b25563f44ca0745b3",
-  "version": "0.3.0",
-  "game_build": "26574302",
+  "bytes": 13332986,
+  "sha256": "8b550a3dfa2657a484ddf9c86ecc99334da9d15fe5853671112ce27948c42d50",
+  "version": "0.4.0",
+  "game_build": "27450222",
   "tests_passed": 44,
   "packaged_exe_roundtrip": {
     "ok": true,
@@ -18,7 +18,8 @@
   "working_game_modified": false,
   "distribution_format": "exe_only",
   "code_signed": false,
-  "source_strings_changed": 1,
-  "unchanged_source_rows": 8805,
+  "source_strings_changed": 24,
+  "new_source_rows": 10,
+  "unchanged_source_rows": 8782,
   "repository": "https://github.com/docwitson/Escape-Academy-Back-2-School-Russian-Translation"
 }

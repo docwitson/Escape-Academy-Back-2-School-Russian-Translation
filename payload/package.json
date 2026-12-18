@@ -1,15 +1,15 @@
 {
-  "version": "0.3.0",
-  "game_build": "26574302",
+  "version": "0.4.0",
+  "game_build": "27450222",
   "files": [
     {
-      "container": "EscapeAcademy2Back2School_Data/StreamingAssets/aa/StandaloneWindows64/yarnprojects__8ef60b869c33d6eb06292ba2909d0534.bundle",
-      "source_sha256": "6bd3a097c04552f81dca406ac2d14764e2841f367cce3fe5b9a0f22f406c6bd4",
-      "patch_sha256": "15e9e49b45f217dbefd5b6f2e462c83da5fc6b19c715a42f06d1a58c14231f5d",
+      "container": "EscapeAcademy2Back2School_Data/StreamingAssets/aa/StandaloneWindows64/yarnprojects__8453083b25ab8fe9f0aa909edbe57395.bundle",
+      "source_sha256": "797c8608fed898d72bfdd1f3997db5fb083c3239d43c9b681bf573bf1b2d6c45",
+      "patch_sha256": "338bccd21cbfba11136255a23efa2e42c99c2e93e82684609615a51fb7d50319",
       "objects_verified": 9,
       "changed_objects": [
         {
-          "asset_file": "CAB-8169808783f2e649ba0dd362091f7bcc",
+          "asset_file": "CAB-494b400503f7c4fed858706ee3073745",
           "path_id": 6561115889310298899
         }
       ],
@@ -17,40 +17,40 @@
       "metadata_unchanged": true,
       "physical_text_edits": 702,
       "forward": "0-forward.bsdiff",
-      "forward_sha256": "d8980c79bb489ee4281587e855ba3542da00a0d625318e736b642235a973bd46",
+      "forward_sha256": "4c8bdf03cdaef32d6a1cb9bd55bd594bcc29633dd9d350072c32379900a6a9cb",
       "reverse": "0-reverse.bsdiff",
-      "reverse_sha256": "08e663f08f5bb284e0680b83a7df303751aaf18fb368497c0286d31c8cf6a427"
+      "reverse_sha256": "052a9196c461e146bf888728b44f5f018ee2875e1d147cbda1c399903694a099"
     },
     {
       "container": "EscapeAcademy2Back2School_Data/sharedassets0.assets",
-      "source_sha256": "cfe41f1c1b640bcb9f7355b3c17588d6a88f7968996c54fba2b31298b292f210",
-      "patch_sha256": "af506808ab6e90d3672c56112924764c32878b7ed5b80a73952e4fc0243df9f4",
-      "objects_verified": 13999,
+      "source_sha256": "6748ac9545350902764ae113a475a732f74fb5d957828e566a1b480a54f7de74",
+      "patch_sha256": "6c8c1916757d58c8582b606cfc1692f53d9c299760aab749f909a922d35d9e5a",
+      "objects_verified": 14054,
       "changed_objects": [
         {
           "asset_file": "sharedassets0.assets",
-          "path_id": 585
+          "path_id": 604
         },
         {
           "asset_file": "sharedassets0.assets",
-          "path_id": 586
+          "path_id": 605
         },
         {
           "asset_file": "sharedassets0.assets",
-          "path_id": 9445
+          "path_id": 9483
         },
         {
           "asset_file": "sharedassets0.assets",
-          "path_id": 9444
+          "path_id": 9482
         }
       ],
       "unchanged_objects_byte_identical": true,
       "metadata_unchanged": true,
-      "physical_text_edits": 8034,
+      "physical_text_edits": 8044,
       "forward": "1-forward.bsdiff",
-      "forward_sha256": "2aada5e35f22e654448b8bc7e67fa6750c06632e74c51791ad9545c679384c83",
+      "forward_sha256": "60d2bc64eda9444d9cb2cad720153eb7fc8faf8025889362dcfd4f1495a64d5c",
       "reverse": "1-reverse.bsdiff",
-      "reverse_sha256": "8bc1708c6fe7512b76933f36495b405ddc932f1d33aa75b350497d47802e91d4"
+      "reverse_sha256": "7397f87e59e7aa924e29432f504dffae6a57493cea3fdfd167a92688e7bf8903"
     }
   ]
 }

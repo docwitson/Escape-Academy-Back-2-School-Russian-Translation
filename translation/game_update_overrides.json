@@ -6,5 +6,236 @@
     "source_sha256": "fadbd9afc6572fd47e37bea2f99fee36592a327adfc27495f5ea45d1449f163c",
     "translation_ru": "Рейна Вайм (1754-1846) была выдающимся эскапистом и педагогом. Родившись в Японии, она с детства страстно увлекалась разгадыванием головоломок. В возрасте девятнадцати лет она эмигрировала в Америку.<br><br>Наибольшую известность ей принесло основание Академии побегов. Сторонники утверждают, что её действия помогли предотвратить вторую Войну головоломок. Критики же заявляют, что её методы были излишне скрытными.",
     "reason": "Steam update corrected the death year from 1842 to 1846; translation updated to match."
+  },
+  {
+    "game_build": "27450222",
+    "id": "gameplay:TIC_Hint_SignalHintB",
+    "previous_source_sha256": "01d1a4db3ea586645cc1cbaee5bc6d5aab5d73caece43f08947adfa46f1dff65",
+    "source_sha256": "f2374c655cdc40011bb10bcb5a235fb401196eda512986adf13d285e7f1753a7",
+    "translation_ru": "Первой должна быть буква {@TIC_TramSteamLock[0]}."
+  },
+  {
+    "game_build": "27450222",
+    "id": "gameplay:PRO_Hint_BookCipher",
+    "previous_source_sha256": "855d662a72cb9b0e93f5a12866af322259d5a63e99c0091a21af5275a410befa",
+    "source_sha256": "ad0cd04dde2d563e516da4188cb3c4a957ac3524cd99151a422187bf19d24e9e",
+    "translation_ru": "Первой должна быть буква «{@PRO_Bookstore_Password[0]}»..."
+  },
+  {
+    "game_build": "27450222",
+    "id": "gameplay:TOW_Hint_LunarB",
+    "previous_source_sha256": "9744d2509b2f8796c859dee302b559b2074392da8a6eab3d4826526991b88456",
+    "source_sha256": "287df269fc698669b42ecfeabc1b92645f4802641242b12006337d7bfea504bf",
+    "translation_ru": "Первой должна быть буква {@TOW_Password_Lunar[0]}."
+  },
+  {
+    "game_build": "27450222",
+    "id": "gameplay:HST_Hint_PlacingA",
+    "previous_source_sha256": "083099f99678d85b536bacf9072f08a2813a8cf4657071ebe65f9f3602bb158c",
+    "source_sha256": "3259fbba8474712a626fdcdcc512c1d4e6f914fcee542bcec770e9daa291db26",
+    "translation_ru": "Чековая книжка должна быть здесь..."
+  },
+  {
+    "game_build": "27450222",
+    "id": "gameplay:HST_Hint_PlacingB",
+    "previous_source_sha256": "55d03a8d485e34f5b90e40ed0ce15691e7532527bcc26156beeb7d9547587ebf",
+    "source_sha256": "83948f8638a981d9eaf98a3d0141490e6e7de1802be3fca764ec2ccd22e562f6",
+    "translation_ru": "Перо должно быть здесь..."
+  },
+  {
+    "game_build": "27450222",
+    "id": "gameplay:HST_Hint_EarthquakeA",
+    "previous_source_sha256": "abbdc7f5f950af5ada3fef21547742c7a91f82267fbd580cdbdbbef69487b089",
+    "source_sha256": "4e93338636d8f94a9e2a57c0fad7734c6199f6f1bc6ff5e28f066e190d353d34",
+    "translation_ru": "Возьми компас в руки, чтобы найти ЮГ!"
+  },
+  {
+    "game_build": "27450222",
+    "id": "gameplay:DET_Hint_SpoilerB",
+    "previous_source_sha256": "9bd19015b0c0fce7263c34364692deded33a6cc480ddc612fc74c3486d2ff285",
+    "source_sha256": "296ebabf303fe05792e740591b9150cd79b61380333a581fc8ed59f083a3ed16",
+    "translation_ru": "Первой должна быть цифра «9»."
+  },
+  {
+    "game_build": "27450222",
+    "id": "gameplay:SEW_Hint_OakB",
+    "previous_source_sha256": "fe5cc3a1974e9df1b2bab6983e653539ba5eeac734e2e228a7c69e5e433361af",
+    "source_sha256": "d30b3efbdc44bcf495f2622547a66b035a8e8bc823aee23d52ae4493036ac926",
+    "translation_ru": "Переставь буквы, чтобы получилось слово, затем введи его на дереве!"
+  },
+  {
+    "game_build": "27450222",
+    "id": "gameplay:PER_Hint_SpoolB",
+    "previous_source_sha256": "5829d879450ac2351c553f7b948b8e81c99fcd604318c69e056d7184d07c7d5d",
+    "source_sha256": "f50587e7f2854aa6a4a440b40ec48f7cda96038ccb4c8f39e03fb18538eec04e",
+    "translation_ru": "Первой должна быть буква {@PER_FabricTemplate_Answer[0]}."
+  },
+  {
+    "game_build": "27450222",
+    "id": "gameplay:CY1_Hint_FootpathB",
+    "previous_source_sha256": "8d356fb8b436b71c6e03881650ac57aec016c09e142064375b33d3807cb0c072",
+    "source_sha256": "8219c851884e5ebbe5432e2f1a9aca29bb3907d4d01c26cbc307b7d676f47763",
+    "translation_ru": "...с помощью этого ключа к шифру! Первой должна быть буква {@CY1_PasswordUnmask[0]}."
+  },
+  {
+    "game_build": "27450222",
+    "id": "gameplay:VON_Hint_WordLockC",
+    "previous_source_sha256": "9f1c6248e710db1517c90999f9f8c7a7b8fac65a2a84cf54a3a09218726be98e",
+    "source_sha256": "cd38097af1cb2ea3e7e6287a707e81c82d54219ad9ef7e9ea46187ec16342bb6",
+    "translation_ru": "...а затем введи их сюда! Первой должна быть буква {@VON_WordLock_PW[0]}."
+  },
+  {
+    "game_build": "27450222",
+    "id": "gameplay:AHY_Hint_TicTacToeB",
+    "previous_source_sha256": "088ee8c53f1145a3bc4f2642fc3a99e374057637ad5a4427866402535d11e6f7",
+    "source_sha256": "d265a682f2203e93ee832224437be4b3a43138fa2eba264f7d30be3f8778a438",
+    "translation_ru": "Куда должны указывать стрелки после игры?"
+  },
+  {
+    "game_build": "27450222",
+    "id": "gameplay:AHY_Hint_ShapesB",
+    "previous_source_sha256": "47f66a2db9e85c4cb6c91eabab7255c7b7889017dfa66d1561a39d732c427bfa",
+    "source_sha256": "51f63f114367c1ecf4312b5f0d0ba0eca3d551f979f4b059d7a59511f9054b6e",
+    "translation_ru": "Затем найди эти фигуры! Первой должна быть '7'."
+  },
+  {
+    "game_build": "27450222",
+    "id": "gameplay:AHY_Hint_TidesB",
+    "previous_source_sha256": "b8911a7aaf9980e611d031f3239fd3db40dee10197af55c4cf1e8f11fb741a1d",
+    "source_sha256": "a89b4236634e7d844c1249834cd2766a287e9ab785963ae206a380056945a26e",
+    "translation_ru": "Корабль начинает в C6. Затем он должен идти вверх к B5..."
+  },
+  {
+    "game_build": "27450222",
+    "id": "gameplay:CY2_Hint_TileA",
+    "previous_source_sha256": "a0ba9ce7612b259ca85d78d2a129b7f759d724b0351b34ab3b8cc60e3d67f50a",
+    "source_sha256": "fc28ec68f66cb62203393e0850e8a07ed5d72085d365b0612b236e4501064000",
+    "translation_ru": "Вставь плитки в этот камень..."
+  },
+  {
+    "game_build": "27450222",
+    "id": "gameplay:CY2_Hint_OldB",
+    "previous_source_sha256": "fa0aa94cde3e0c6b9bb6f65175cd3d01cbe1034ae86bb2577fa96002ce9c5a79",
+    "source_sha256": "68b80be32eab4d7b3992fefed9711279e403bce648b8f3efee88c8ce44fd3c20",
+    "translation_ru": "Жёлудь должен быть в левом верхнем углу."
+  },
+  {
+    "game_build": "27450222",
+    "id": "gameplay:MUS_Hint_SliderA",
+    "previous_source_sha256": "970b5a9e91da27d6d3babfe47046897060ceaad6f71ef4bdec828306a0b43de9",
+    "source_sha256": "b345bb9e66029cc36c888811aa46932d793826555e0d2eb135288ed2f967cb07",
+    "translation_ru": "Первая нота должна начинаться посередине..."
+  },
+  {
+    "game_build": "27450222",
+    "id": "gameplay:MUS_Hint_SliderB",
+    "previous_source_sha256": "f829f92ea9887bce1e4775cace493eb2596baa25f5c308cdb6735a2d22cd39bc",
+    "source_sha256": "1b924dab0a8248ae6e52c06661e65d0dbba5a3ba9340b1c0ef5d7dbbac6c43c9",
+    "translation_ru": "Следующая нота должна быть на три деления ниже..."
+  },
+  {
+    "game_build": "27450222",
+    "id": "gameplay:CY3_Hint_StatueClueA",
+    "previous_source_sha256": "58fe660c1ebf74d098030ce776ee03effdd4f43fb8b7cfd50d46ffa2b48088c5",
+    "source_sha256": "002daee450a2185ddea63b44a821b44af9fe203e724363bca1d1cb556b838acb",
+    "translation_ru": "Закончи фразу. Она должна начинаться с буквы {@CY3_Meta_SecretPhraseStart[0]}."
+  },
+  {
+    "game_build": "27450222",
+    "id": "gameplay:CY3_Hint_Jigsaw",
+    "previous_source_sha256": "94703132c03a466ccf5ef3c454aa18a07297d1a5a8aed147ebd0fa68a5fd4a47",
+    "source_sha256": "b48313b63d9409d528a0bf5df7e55c30c1f6adafdbe7cbe3b4d0fa581a219123",
+    "translation_ru": "Собери мозаику! Чернильное пятно должно быть в правом верхнем углу."
+  },
+  {
+    "game_build": "27450222",
+    "id": "gameplay:TRK_Hint_GroovyA",
+    "previous_source_sha256": "e726bbd17dd16f035de7c74a8ee153b386ff5bfb332cff37656ce412201488bf",
+    "source_sha256": "20318a785355c05c3a3ac6b29cee769e3b39e7e9cfe3708e0a48411c5cb52c1d",
+    "translation_ru": "Первым символом должен быть волнистый оранжевый круг..."
+  },
+  {
+    "game_build": "27450222",
+    "id": "yarn:line:0d8ebb1",
+    "previous_source_sha256": "26a042c01b7aec951711ab973a654f06d0f45b545032f26983cdbe1719fcad92",
+    "source_sha256": "1dd718a1fa82f93d63160bf2468e8e982add2ce5d1b073a4b88853c5dc5901fd",
+    "translation_ru": "Professor Bonilla:Теперь, когда ты здесь, в сборе... <i>почти</i> все. <style=\"clue\">Пейдж Тёрнер так и нет, да?</style> Что вообще творится с посещаемостью в этом семестре..."
+  },
+  {
+    "game_build": "27450222",
+    "id": "yarn:line:03990b3",
+    "previous_source_sha256": "8f9ee6cd1a7161c6491e9db4e8133e046b93f4c2d6d8d7fc4b22efb359aa1308",
+    "source_sha256": "62d37927930e8594997edb8545d91d8dfb723262a2a8e9de9df1bd260563e6dc",
+    "translation_ru": "Professor Von Bellini:О, то собрание преподавателей... о нём совершенно не стоит переживать! Мне просто сделали необоснованный выговор за мою науку. <i>Снова.</i>"
+  },
+  {
+    "game_build": "27450222",
+    "id": "gameplay:GUIMap_Clocktower",
+    "previous_source_sha256": null,
+    "source_sha256": "a570a0670c557bfa0d143fb4149a2806ec4b2af4026614a772d7a95abe23ee19",
+    "translation_ru": "Часовая башня"
+  },
+  {
+    "game_build": "27450222",
+    "id": "gameplay:GUIMap_Turbine",
+    "previous_source_sha256": null,
+    "source_sha256": "a5015832969219f65ff19d56ca6cc796a5c522b8d7a0a41c5d1980e413517cc2",
+    "translation_ru": "Ветряная турбина"
+  },
+  {
+    "game_build": "27450222",
+    "id": "gameplay:GUI_Backup",
+    "previous_source_sha256": null,
+    "source_sha256": "838557924a5cdfb2f10f233635223e79be8443aef62f9d176cfe18787a2e8b03",
+    "translation_ru": "Резервная копия"
+  },
+  {
+    "game_build": "27450222",
+    "id": "gameplay:GUI_JournalChapterEpilogue",
+    "previous_source_sha256": null,
+    "source_sha256": "64186d3a47fa48395ca92bc8cf24deb55eb59497bbfc14753195928ef292da66",
+    "translation_ru": "Эпилог"
+  },
+  {
+    "game_build": "27450222",
+    "id": "gameplay:GUI_LeaveRoom",
+    "previous_source_sha256": null,
+    "source_sha256": "c7837b57cb11eee0bf2d3522ba59eec717383df5f0629764d0db782c652d6028",
+    "translation_ru": "Покинуть комнату"
+  },
+  {
+    "game_build": "27450222",
+    "id": "gameplay:GUI_LeaveRoomConfirm",
+    "previous_source_sha256": null,
+    "source_sha256": "b953ecd1cbbb2662cb9a0d60041f6220683807b560658021233a37f3ede970df",
+    "translation_ru": "Покинуть комнату и вернуться в общежитие? Эта попытка не будет оценена."
+  },
+  {
+    "game_build": "27450222",
+    "id": "gameplay:GUI_SaveLabelFormat",
+    "previous_source_sha256": null,
+    "source_sha256": "bcfa736711c47ecae5ec51af57660090f2082a084d889b25c616a442be3a2b98",
+    "translation_ru": "{0} – {1}"
+  },
+  {
+    "game_build": "27450222",
+    "id": "gameplay:RAT_Meta_MissingList",
+    "previous_source_sha256": null,
+    "source_sha256": "26e4aef5807d6cda1e0b1425139a6e28faa4b203c738fea4c6152195d0c38182",
+    "translation_ru": "Без списка покупок мне в магазине делать нечего..."
+  },
+  {
+    "game_build": "27450222",
+    "id": "gameplay:petFollow",
+    "previous_source_sha256": null,
+    "source_sha256": "bb9f2a651329fead6648eab78d51124e886970dd128ffdec47a407f682f9c717",
+    "translation_ru": "Погладить / позвать за собой"
+  },
+  {
+    "game_build": "27450222",
+    "id": "gameplay:petStop",
+    "previous_source_sha256": null,
+    "source_sha256": "dcb002018a87ed5475b100ea2dad3dc6cfd42b95b662efa31ae9b25705f291ae",
+    "translation_ru": "Погладить / оставить здесь"
   }
 ]
